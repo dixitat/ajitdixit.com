@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Portfolio · Ajit Dixit</title>
-<meta name="description" content="Things Ajit Dixit has built — Powder Run (a first-person 3D ski game), Snake Odyssey, an interactive world cities map and more.">
+<meta name="description" content="Things Ajit Dixit has built — Sunset Run (an 80s-style racing game), Powder Run (a first-person 3D ski game), Snake Odyssey, an interactive world cities map and more.">
 <link rel="canonical" href="https://ajitdixit.com/portfolio/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ajit Dixit">
 <meta property="og:title" content="Portfolio · Ajit Dixit">
-<meta property="og:description" content="Things Ajit Dixit has built — Powder Run (a first-person 3D ski game), Snake Odyssey, an interactive world cities map and more.">
+<meta property="og:description" content="Things Ajit Dixit has built — Sunset Run (an 80s-style racing game), Powder Run (a first-person 3D ski game), Snake Odyssey, an interactive world cities map and more.">
 <meta property="og:url" content="https://ajitdixit.com/portfolio/">
 <meta property="og:image" content="https://ajitdixit.com/assets/img/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -17,7 +17,7 @@
 <meta property="og:image:alt" content="Ajit Dixit — Product &amp; AI">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Portfolio · Ajit Dixit">
-<meta name="twitter:description" content="Things Ajit Dixit has built — Powder Run (a first-person 3D ski game), Snake Odyssey, an interactive world cities map and more.">
+<meta name="twitter:description" content="Things Ajit Dixit has built — Sunset Run (an 80s-style racing game), Powder Run (a first-person 3D ski game), Snake Odyssey, an interactive world cities map and more.">
 <meta name="twitter:image" content="https://ajitdixit.com/assets/img/og-image.png">
 <meta name="theme-color" content="#0B0D12">
 <link rel="icon" type="image/png" href="/assets/img/logo.png">
@@ -51,6 +51,32 @@
     <p class="lead">Small projects I've built with code and prompt engineering.</p>
   </section>
   <div class="bento">
+    <section class="card span-4 stack" id="sunset-run">
+      <div class="row-between"><span class="pill">JavaScript · Canvas · Built with Claude</span><span class="muted" style="font-size: 14px;">Dec 2026</span></div>
+      <h2 style="font-size: 30px; font-weight: 800;">Sunset Run</h2>
+      <p class="muted" style="margin: 0; max-width: 860px;">An 80s-style arcade racing game with 20 roads across five coasts, from Malibu to Monte Carlo. Pick one of four cars, tune and paint it in the garage, customize your driver, and beat the clock to earn stars and unlock the next road.</p>
+      <div class="game-embed" id="sunsetEmbed">
+        <img src="/portfolio/sunset-run/poster.jpg" alt="Sunset Run racing game: a sports car driving along a sunny coastal road">
+        <button class="btn play-btn" type="button" id="sunsetPlay">▶ Play here</button>
+      </div>
+      <div class="btn-row">
+        <a class="btn ghost" href="/portfolio/sunset-run/">Open full screen</a>
+      </div>
+      <p class="muted" style="margin: 0; font-size: 14px;">← → or A/D to steer · ↓, S or Space to brake · Esc to pause. The car accelerates on its own. On a phone, tilt to steer or switch to buttons in Settings.</p>
+      <script>
+        document.getElementById('sunsetPlay').addEventListener('click', function () {
+          var box = document.getElementById('sunsetEmbed');
+          var f = document.createElement('iframe');
+          f.src = '/portfolio/sunset-run/';
+          f.title = 'Sunset Run game';
+          f.allow = 'fullscreen; autoplay; accelerometer; gyroscope';
+          f.setAttribute('allowfullscreen', '');
+          box.innerHTML = '';
+          box.appendChild(f);
+          f.focus();
+        });
+      </script>
+    </section>
     <section class="card span-4 stack" id="powder-run">
       <div class="row-between"><span class="pill">3D · JavaScript · three.js</span><span class="muted" style="font-size: 14px;">Nov 2026</span></div>
       <h2 style="font-size: 30px; font-weight: 800;">Powder Run</h2>
